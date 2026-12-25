@@ -1,5 +1,10 @@
 # meowvim-keyboard-layouts
 
+> [!WARNING]
+> **This project is closed.** It is no longer used or developed: there will be
+> no new releases, fixes or security updates, and the repository is kept as a
+> read-only archive.
+
 A [meowctl](https://github.com/meowshed/meowctl) registry module — Hammerspoon Spoon that switches macOS keyboard layout based on Neovim mode.
 
 ## What it does
